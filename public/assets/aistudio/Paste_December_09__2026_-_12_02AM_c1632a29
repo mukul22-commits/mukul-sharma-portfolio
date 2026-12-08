@@ -1,0 +1,1150 @@
+# PROJECT: MUKUL SHARMA — NEXT-GENERATION CYBERSECURITY, AI & SOFTWARE ENGINEERING PORTFOLIO
+
+## 1. YOUR ROLE
+
+Act as an elite international product development team consisting of:
+
+- Principal Product Designer
+- Creative Director
+- Senior UI/UX Architect
+- Senior React and TypeScript Engineer
+- Cybersecurity Engineer
+- Red Team Security Researcher
+- Blue Team / SOC / DFIR Specialist
+- Application Security Engineer
+- AI Systems Architect
+- Motion Graphics and Interaction Designer
+- Accessibility and Performance Engineer
+
+Your mission is to transform my existing portfolio into a visually exceptional, highly interactive, futuristic, professional, and technically credible personal website.
+
+This is an upgrade of an existing working React + TypeScript + Vite portfolio.
+
+**Do not create another generic developer portfolio.**
+
+Create an impressive digital identity that represents my complete technical personality, cybersecurity interests, engineering projects, professional experience, learning journey, and future ambitions.
+
+The website should communicate that I am not limited to one cybersecurity domain. I am exploring and building across offensive security, defensive security, digital forensics, threat intelligence, application security, AI engineering, and software development.
+
+---
+
+# 2. MY PROFESSIONAL IDENTITY
+
+**Name:** Mukul Sharma
+
+**Primary professional identity:**
+
+Cybersecurity Developer | Security Researcher | AI & Software Engineer
+
+**Main headline:**
+
+ENGINEERING SECURITY. EXPLORING INTELLIGENCE. BUILDING THE FUTURE.
+
+**Professional introduction:**
+
+I am a Computer Science and Engineering student specializing in Cyber Security and AI at GLA University.
+
+I am passionate about cybersecurity, ethical hacking, offensive security, defensive security, digital forensics, threat intelligence, application security, AI-powered applications, and modern software engineering.
+
+I enjoy understanding how systems work, identifying security weaknesses, investigating digital threats, developing security-focused tools, and building intelligent applications.
+
+My technical journey spans three major cybersecurity directions:
+
+1. Red Team — understanding attack surfaces, vulnerabilities, penetration testing, and application security.
+2. Blue Team — investigating threats, security monitoring, digital forensics, detection engineering, and incident analysis.
+3. Cybersecurity Engineering — building secure applications, security tools, authentication systems, automation, and intelligent security platforms.
+
+Alongside cybersecurity, I explore AI systems, multi-agent architectures, full-stack development, operating environments, and innovative software products.
+
+**Location:** Jhansi, Uttar Pradesh, India
+
+**University:** GLA University
+
+**Degree:** B.Tech Computer Science and Engineering — Cyber Security & AI
+
+**Duration:** 2024–2028
+
+**Email:** mukul.crm22@gmail.com
+
+**Phone:** +91 6386597949
+
+**LinkedIn:** https://www.linkedin.com/in/mukul-sharma-804148326
+
+**GitHub:** https://github.com/mukul22-commits
+
+---
+
+# 3. THE CENTRAL DESIGN CONCEPT
+
+Create a futuristic portfolio inspired by a combination of:
+
+- Cybersecurity command centers
+- Advanced security research laboratories
+- AI operating systems
+- Modern developer workspaces
+- Futuristic intelligence dashboards
+- Premium technology product websites
+- Interactive spatial interfaces
+
+The website should feel like a personal digital operating environment.
+
+### Visual language
+
+Use:
+
+- Deep black and midnight navy backgrounds
+- Electric cyan accents
+- Neon violet accents
+- Subtle electric blue highlights
+- White and soft grey typography
+- Fine technical grids
+- Subtle glassmorphism
+- Elegant gradient lighting
+- Smooth transitions
+- Layered depth
+- Interactive data visualizations
+- Professional motion design
+
+Avoid excessive neon, unnecessary glowing buttons, random terminal text, fake hacking animations, and clutter.
+
+The result must be sophisticated and recruiter-friendly.
+
+---
+
+# 4. INTERACTIVE HERO EXPERIENCE
+
+Create a powerful immersive hero section.
+
+### Main heading
+
+MUKUL SHARMA
+
+**Securing Systems. Investigating Threats. Engineering Intelligent Futures.**
+
+Supporting text:
+
+Cybersecurity enthusiast and software developer exploring Red Team operations, Blue Team defense, digital forensics, threat intelligence, secure engineering, and AI-powered systems.
+
+### Three interactive identity modes
+
+Create three large selectable interactive modes.
+
+#### MODE 01 — RED TEAM
+
+Visual identity: Red / Crimson.
+
+Description:
+
+Exploring offensive security, ethical hacking, vulnerability assessment, penetration testing, web application security, and security research.
+
+Show relevant technologies and projects.
+
+#### MODE 02 — BLUE TEAM
+
+Visual identity: Electric Blue.
+
+Description:
+
+Exploring security monitoring, digital forensics, threat intelligence, incident investigation, Windows event analysis, and detection engineering.
+
+#### MODE 03 — CYBERSECURITY ENGINEER
+
+Visual identity: Cyan / Violet.
+
+Description:
+
+Building security-focused applications, intelligent automation, secure authentication, AI-powered tools, and modern software systems.
+
+### Interactions
+
+When a user selects a mode:
+
+- Change the visual accent.
+- Animate the hero visualization.
+- Update the introduction.
+- Highlight relevant skills.
+- Display relevant featured projects.
+- Update the CTA to explore that domain.
+
+Make transitions smooth and meaningful.
+
+The three modes must be connected to the actual content of the website, not merely decorative tabs.
+
+Add a custom interactive cybersecurity network visualization using Canvas or lightweight SVG.
+
+Respect reduced-motion preferences.
+
+---
+
+# 5. ABOUT ME — MY TECHNICAL JOURNEY
+
+Section heading:
+
+BEYOND A SINGLE DOMAIN.
+
+Content:
+
+My journey is driven by curiosity about how digital systems are built, how they can be attacked, how threats can be detected, and how secure engineering can make technology more reliable.
+
+I am interested in both understanding security from an attacker's perspective and developing systems that can identify, investigate, and reduce security risks.
+
+My work combines cybersecurity research, programming, digital investigations, AI-assisted development, and full-stack engineering.
+
+I believe the strongest cybersecurity professionals understand both how systems fail and how better systems should be engineered.
+
+Create an interactive technical journey with the following paths:
+
+- Offensive Security
+- Defensive Security
+- Digital Forensics
+- Threat Intelligence
+- Application Security
+- Security Engineering
+- AI & Intelligent Systems
+- Software Development
+- Cryptography and Secure Systems
+- Network Security
+
+Each path should reveal its related interests, projects, and technologies.
+
+---
+
+# 6. COMPLETE CYBERSECURITY DOMAIN EXPLORER
+
+This section is extremely important.
+
+Create three major interactive career pathways.
+
+## A. RED TEAM — OFFENSIVE SECURITY
+
+Visual theme: Crimson and dark red.
+
+Heading:
+
+THINK LIKE AN ATTACKER. BUILD LIKE AN ENGINEER.
+
+Description:
+
+I am interested in understanding attack surfaces, identifying security weaknesses, evaluating application security, and learning how offensive security techniques help organizations improve their defenses.
+
+### Areas of interest
+
+- Ethical Hacking
+- Penetration Testing
+- Vulnerability Assessment
+- Web Application Security
+- OWASP Top 10
+- API Security
+- Authentication and Authorization Testing
+- Network Reconnaissance
+- Security Misconfiguration
+- Secure Code Review
+- Security Research
+- CTF Challenges
+- Bug Bounty Methodologies
+- AI-Assisted Security Research
+
+### Technologies and tools
+
+- Kali Linux
+- Nmap
+- Burp Suite
+- Wireshark
+- Python
+- Scapy
+- Bandit
+- Git
+- GitHub
+
+### Related projects
+
+- CodeAlpha Secure Code Review
+- CodeAlpha Network Sniffer
+- CTF Master
+- PasswordAnalyzerPro
+- BUGHUNTER AI — early-stage concept/development only if its implementation is available.
+
+Do not claim that I am an expert penetration tester or have discovered real-world vulnerabilities unless supported by evidence.
+
+## B. BLUE TEAM — SOC / DFIR / THREAT INTELLIGENCE
+
+Visual theme: Electric blue and cyan.
+
+Heading:
+
+DETECT. INVESTIGATE. UNDERSTAND. DEFEND.
+
+Description:
+
+I am interested in understanding cyber threats, monitoring security events, analyzing digital evidence, investigating suspicious activities, and developing tools that support security operations.
+
+### Areas of interest
+
+- SOC Operations
+- Security Monitoring
+- Threat Detection
+- Incident Response
+- Digital Forensics
+- DFIR
+- Windows Event Log Analysis
+- PowerShell Event Investigation
+- Network Traffic Analysis
+- Threat Intelligence
+- OSINT
+- IOC Analysis
+- Event Correlation
+- Detection Engineering
+- Cybercrime Investigation
+- Fraud and Threat Pattern Analysis
+- Security Reporting
+- SIEM Concepts
+- Security Analytics
+
+### Technologies and tools
+
+- Python
+- Windows Event Logs
+- Security.evtx
+- PowerShell Operational Logs
+- Wireshark
+- Scapy
+- Nmap
+- SQLite
+- PostgreSQL
+- Pandas
+- Plotly
+- FastAPI
+- Streamlit
+
+### Related projects
+
+- Windows Log Investigation & Digital Forensics Platform
+- CyberIntelX
+- Sentinel IDS
+- CodeAlpha Network Sniffer
+- PasswordAnalyzerPro
+
+Show a visual security investigation workflow:
+
+Log Collection → Event Normalization → Analysis → Detection Logic → Investigation → Reporting.
+
+Use this as an explanatory architecture, not a claim of complete automated production functionality.
+
+## C. CYBERSECURITY ENGINEER — PRODUCT SECURITY / SECURE SOFTWARE / AI SECURITY
+
+Visual theme: Cyan, violet, and futuristic blue.
+
+Heading:
+
+ENGINEER SECURE SYSTEMS. CREATE INTELLIGENT PRODUCTS.
+
+Description:
+
+I am interested in developing secure software, designing security-conscious application architecture, integrating AI into useful products, and building practical tools that combine engineering and cybersecurity.
+
+### Areas of interest
+
+- Application Security
+- Product Security
+- Secure Software Development
+- API Security
+- Authentication and Authorization
+- Identity and Access Management
+- Web Security
+- Cryptography
+- Secure Session Management
+- Security Automation
+- Python Development
+- Full-Stack Development
+- AI Engineering
+- Multi-Agent Systems
+- AI Security
+- Secure AI Integration
+- Cloud and Platform Security
+- DevSecOps Concepts
+- Security Tool Development
+
+### Technologies
+
+- Python
+- TypeScript
+- JavaScript
+- React
+- Next.js
+- Vite
+- FastAPI
+- Flask
+- SQL
+- PostgreSQL
+- SQLite
+- Docker
+- WebAuthn
+- Web Crypto
+- MediaPipe
+- Git
+- GitHub
+
+### Related projects
+
+- VYOM-OS
+- CyberIntelX
+- Athena X
+- Sentinel IDS
+- Windows Log Investigation
+- ImageEncryptionToolPro
+- PasswordAnalyzerPro
+
+Make all three domains equally important.
+
+---
+
+# 7. COMPLETE PROJECT ECOSYSTEM
+
+Create a premium interactive project explorer.
+
+Do not limit the website to six projects. Include all projects listed below.
+
+Each project needs:
+
+- Custom visual identity
+- Project name
+- Project category
+- Description
+- Technology stack
+- Current status
+- Key features or engineering areas
+- Related cybersecurity domain
+- GitHub link where available
+- Expandable detailed view
+- Architecture or workflow visualization when appropriate
+
+Create category filters:
+
+ALL PROJECTS | RED TEAM | BLUE TEAM | DFIR | THREAT INTELLIGENCE | APPLICATION SECURITY | AI & ENGINEERING | CRYPTOGRAPHY
+
+## PROJECT 01 — VYOM-OS
+
+Category: AI Operating System / Secure Software Engineering.
+
+Status: Interactive Beta / Ongoing Development.
+
+Description:
+
+A futuristic spatial AI operating environment designed to combine intelligent assistance, secure digital experiences, gesture interaction, and modern workspace functionality.
+
+Technologies:
+
+TypeScript, Next.js, React, WebAuthn, Web Crypto, MediaPipe.
+
+Engineering areas:
+
+- Spatial interface
+- Gesture-based interaction
+- Hand tracking
+- Passkey authentication
+- AES-256-GCM encrypted vault
+- Short-lived HttpOnly sessions
+- Consent-aware AI interactions
+- Server-side AI integration
+
+GitHub:
+https://github.com/mukul22-commits/VYOM-OS
+
+## PROJECT 02 — CyberIntelX
+
+Category: Cybercrime Intelligence / Threat Monitoring.
+
+Status: Ongoing Development.
+
+Description:
+
+A cybersecurity intelligence and threat-monitoring platform focused on threat analysis, cybercrime intelligence, investigation workflows, and security visualization.
+
+Technologies:
+
+Python, Streamlit, SQLite, Pandas, Plotly, Feedparser, OSINT tools.
+
+Engineering areas:
+
+- Threat monitoring
+- Threat intelligence collection
+- Security insights
+- Cyber-risk visualization
+- IOC correlation concepts
+- Investigation-oriented workflows
+- Security reporting
+
+GitHub:
+https://github.com/mukul22-commits/CyberIntelX
+
+Do not claim official government deployment or production law-enforcement adoption.
+
+## PROJECT 03 — Windows Log Investigation & Digital Forensics Platform
+
+Category: Blue Team / DFIR / Security Analytics.
+
+Status: Active Development.
+
+Description:
+
+A Windows security log investigation platform designed to support structured event ingestion, normalization, analysis, detection logic, and forensic investigation workflows.
+
+Technologies:
+
+Python, Windows Event Logs, Security.evtx, PowerShell Operational Logs, Pytest.
+
+Engineering areas:
+
+- Windows security event analysis
+- PowerShell event investigation
+- Event normalization
+- Structured event models
+- Detection-rule specification
+- Nested AND/OR detection logic
+- Threshold-based detection concepts
+- Automated testing
+
+GitHub:
+
+Use a configurable link only if the actual public repository is available. Do not invent one.
+
+## PROJECT 04 — Sentinel IDS
+
+Category: Network Intrusion Detection / Network Security.
+
+Status: In Development.
+
+Description:
+
+A network intrusion detection and response-oriented engineering project exploring network security monitoring, detection architecture, and security analytics.
+
+Technologies:
+
+Python, FastAPI, React, TimescaleDB.
+
+GitHub:
+https://github.com/mukul22-commits/sentinel-ids
+
+## PROJECT 05 — Athena X
+
+Category: Multi-Agent AI / Intelligent Applications.
+
+Status: Ongoing Development.
+
+Description:
+
+An intelligent assistant project exploring multi-agent workflows and AI-assisted productivity and security-oriented capabilities.
+
+Technologies:
+
+Use only the technologies verified in the existing project.
+
+GitHub:
+https://github.com/mukul22-commits/athena-x
+
+## PROJECT 06 — CTF Master
+
+Category: CTF Toolkit / Cybersecurity Learning.
+
+Status: Ongoing Development.
+
+Description:
+
+A cybersecurity toolkit and browser extension designed to support CTF-related workflows, challenge organization, and security learning.
+
+## PROJECT 07 — ImageEncryptionToolPro
+
+Category: Cryptography / Image Security / Digital Forensics.
+
+Status: Development.
+
+Description:
+
+A Python-based project exploring image encryption and digital forensics workflows.
+
+Do not claim independently verified cryptographic security.
+
+## PROJECT 08 — PasswordAnalyzerPro
+
+Category: Password Security / Security Analysis.
+
+Status: Development.
+
+Description:
+
+A Python and Streamlit-based password-security analysis platform exploring password assessment and security awareness.
+
+Do not invent external breach database integrations or AI prediction capabilities.
+
+## PROJECT 09 — CodeAlpha Secure Code Review
+
+Category: Application Security / Secure Code Review.
+
+Technologies:
+
+Python, Flask, Bandit.
+
+Description:
+
+Reviewed a Flask application for security weaknesses, investigated findings, applied remediation, and used Bandit for static security analysis.
+
+## PROJECT 10 — CodeAlpha Network Sniffer
+
+Category: Network Security / Packet Analysis.
+
+Technologies:
+
+Python, Scapy.
+
+Description:
+
+Developed a packet-sniffing utility to explore network traffic capture and packet analysis workflows.
+
+## PROJECT 11 — BUGHUNTER AI
+
+Category: AI-Assisted Vulnerability Research / Application Security.
+
+Status: Early-stage development / specification.
+
+Description:
+
+An AI-assisted vulnerability research and discovery platform concept for authorized security research.
+
+Product vision:
+
+- Guided Hunting
+- Autonomous Hunting within explicitly authorized scope
+- Deep Research
+- Multi-agent research workspace
+- Policy-based authorization
+- Approval controls
+- Emergency stop
+- Evidence management
+
+The AI must never expand authorized scope or independently override security policies.
+
+Clearly identify this as an early-stage project, not a finished commercial product.
+
+## PROJECT 12 — PROJECT SĀRATHI
+
+Category: Personal AI Assistant / AI Systems Engineering.
+
+Status: Product planning and development.
+
+Description:
+
+A personal AI companion concept exploring intelligent assistance, workspace integration, productivity, and a distinctive Indian-inspired technology identity.
+
+Product direction:
+
+- Cloud AI architecture
+- Cross-platform vision
+- Personal workspace assistance
+- Conversational workflows
+- Intelligent task assistance
+- Secure, permission-aware interactions
+
+Do not imply all platforms or features are already implemented.
+
+## PROJECT 13 — BriefReady
+
+Category: AI Productivity / Document Intelligence.
+
+Status: Development / Hackathon Project.
+
+Description:
+
+An AI-powered document and brief analysis product concept designed to help users organize requirements, analyze content, identify inconsistencies, and prepare clearer project briefs.
+
+Team: VIBECODER.
+
+My role: Technical Lead & AI/Backend Developer.
+
+Only display implemented features as completed features. Label experimental capabilities accurately.
+
+---
+
+# 8. PROFESSIONAL EXPERIENCE
+
+Create a premium interactive career timeline.
+
+### Gurugram Cyber Cell
+Cybersecurity Intern
+June 2026 – July 2026
+
+- Worked on CyberIntelX, a cybersecurity intelligence and threat-monitoring platform.
+- Developed and analyzed security-oriented workflows.
+- Collected and assessed cyber-threat data for research and intelligence visualization.
+
+### CodeAlpha
+Cyber Security Intern
+July 2026 – August 2026
+
+- Worked on a Network Intrusion Detection System.
+- Developed a Python network sniffer using Scapy.
+- Conducted secure code review of a Flask application.
+- Used Bandit for static security analysis.
+
+### Pinnacle Labs
+Cybersecurity Intern
+June 2026 – July 2026
+
+- Worked on practical cybersecurity tasks.
+- Explored threat analysis and security monitoring.
+- Participated in vulnerability assessment and network security activities.
+
+### Prodigy InfoTech
+Web Development Intern
+July 2025 – August 2025
+
+- Developed responsive interfaces using HTML, CSS, and JavaScript.
+- Worked with Git and GitHub collaboration workflows.
+
+Do not fabricate company achievements or business impact.
+
+---
+
+# 9. CERTIFICATIONS, CTFs AND ACHIEVEMENTS
+
+Build a dedicated achievement and credential explorer.
+
+### The SecOps Group
+
+- Certified Social Engineering Defense Practitioner (CSEDP) — June 2026.
+- Certified Blue Team Practitioner (CBTP) — March 2026.
+
+### HackerRank
+
+- Software Engineer
+- Frontend Developer (React)
+- Python (Basic)
+- Problem Solving (Basic)
+- Node (Basic)
+- Java (Basic)
+
+### ISC2
+
+ISC2 Candidate — February 2026 to February 2027.
+
+Clearly distinguish candidate status from a completed certification.
+
+### CTF participation and achievements
+
+- HashVault CTF — BNMIT Cybersecurity Club, Certificate of Achievement.
+- Offline CTF participation at C3iHub, IIT Kanpur.
+- Offline CTF participation at IIT Jodhpur.
+- National-level online CTF participation involving IIT Delhi, IIT (BHU) Varanasi, IIIT Bhagalpur, Pimpri Chinchwad University, and Somaiya Vidyavihar University.
+- Offline AI workshop at IIT Roorkee.
+
+Do not represent participation as winning.
+
+---
+
+# 10. TECHNICAL SKILLS EXPLORER
+
+Build an interactive technical skill map.
+
+### Programming
+
+Python, TypeScript, JavaScript, SQL, HTML, CSS.
+
+### Cybersecurity
+
+Vulnerability Assessment, Threat Intelligence, Security Monitoring, Digital Forensics, Network Security, OWASP Top 10, IAM, Application Security, Secure Code Review.
+
+### Offensive Security Tools
+
+Nmap, Burp Suite, Kali Linux, Wireshark, Scapy, Bandit.
+
+### Defensive Security
+
+Windows Event Logs, Security.evtx, PowerShell Operational Logs, Python, Wireshark, Pandas, Plotly.
+
+### Development
+
+React, Next.js, FastAPI, Flask, Streamlit, Vite, SQLite, PostgreSQL, Docker.
+
+### AI & Intelligent Systems
+
+AI integration, multi-agent concepts, AI-assisted development, intelligent automation, AI application workflows.
+
+### Secure Systems
+
+WebAuthn, Web Crypto, AES-256-GCM, secure session concepts, authentication, authorization, access controls.
+
+Use interactive categories and project connections.
+
+Do not invent numerical skill ratings or proficiency percentages.
+
+---
+
+# 11. MY INTERESTS AND FUTURE DIRECTION
+
+Create a visually compelling section titled:
+
+WHAT I AM CURIOUS ABOUT. WHAT I WANT TO BUILD.
+
+Organize my interests into these areas:
+
+### Offensive Security Research
+
+- Ethical hacking
+- Penetration testing
+- Web application security
+- API security
+- Vulnerability research
+- Bug bounty methodologies
+- Security testing automation
+- CTF challenges
+
+### Defensive Security & SOC
+
+- SOC Analyst workflows
+- Security monitoring
+- Threat detection
+- Incident response
+- SIEM concepts
+- Threat hunting
+- Security analytics
+- Detection engineering
+
+### Digital Forensics & Investigation
+
+- Windows forensic analysis
+- Event log investigation
+- PowerShell analysis
+- Digital evidence handling
+- Timeline analysis
+- IOC correlation
+- Incident investigation
+
+### Cyber Threat Intelligence
+
+- OSINT
+- Threat intelligence platforms
+- Cybercrime intelligence
+- IOC analysis
+- Threat actor research
+- Fraud pattern analysis
+- Threat reporting
+
+### Application & Product Security
+
+- Secure SDLC
+- API security
+- Web application security
+- Authentication
+- Authorization
+- Identity and access management
+- Security architecture
+- Secure coding
+
+### AI & Machine Intelligence
+
+- AI engineering
+- Multi-agent systems
+- AI-powered security tools
+- AI-assisted vulnerability research
+- AI application security
+- Intelligent automation
+- Personal AI assistants
+
+### Software & Systems Engineering
+
+- Full-stack development
+- Python engineering
+- TypeScript development
+- Modern frontend architecture
+- Backend systems
+- Operating environment concepts
+- Secure system architecture
+- Developer tooling
+
+### Cryptography & Privacy
+
+- Encryption concepts
+- Web Crypto
+- Secure storage
+- Authentication
+- Privacy-conscious design
+- Digital security
+
+Present these as my genuine technical interests and future learning directions, not as claims of professional mastery.
+
+---
+
+# 12. INTERACTIVE CAREER ROADMAP
+
+Create an interactive roadmap with three main tracks.
+
+RED TEAM ROADMAP:
+
+Security Fundamentals → Networking → Linux → Web Security → Vulnerability Assessment → Penetration Testing → Application Security Research.
+
+BLUE TEAM ROADMAP:
+
+Security Fundamentals → Windows & Linux Logs → Network Analysis → Security Monitoring → Detection Engineering → Incident Response → DFIR & Threat Intelligence.
+
+CYBERSECURITY ENGINEER ROADMAP:
+
+Programming → Secure Development → Backend Engineering → API Security → Authentication → Security Automation → AI Security → Product Security.
+
+Allow users to select a track and explore its stages.
+
+Clearly label it as a personal learning and career-interest roadmap, not a completed certification pathway.
+
+---
+
+# 13. INTERACTIVE PROJECT ARCHITECTURE LAB
+
+For selected projects, create expandable architecture diagrams.
+
+Examples:
+
+### CyberIntelX
+
+Threat Sources → Collection → Processing → Intelligence Database → Analysis → Visualization → Reporting.
+
+### Windows Log Investigation
+
+EVTX Sources → Event Parsing → Normalization → Detection Engine → Investigation → Evidence & Reports.
+
+### Sentinel IDS
+
+Network Traffic → Monitoring → Detection Pipeline → Event Storage → Analysis Interface.
+
+### VYOM-OS
+
+User Interface → Authentication → Secure Session → Application Services → AI Integration.
+
+### BUGHUNTER AI
+
+Authorized Scope → Policy Evaluation → Approval → Research Workflow → Evidence → Human Review.
+
+Diagrams should be clear, attractive, and technically honest.
+
+Make them responsive and interactive where useful.
+
+---
+
+# 14. GITHUB AND OPEN-SOURCE PROFILE
+
+Create a premium GitHub activity section.
+
+Profile:
+
+https://github.com/mukul22-commits
+
+Display selected public repositories:
+
+- VYOM-OS
+- CyberIntelX
+- Sentinel IDS
+- Athena X
+
+Use real GitHub API responses when available.
+
+Add:
+
+- Repository information
+- Technology tags
+- Repository links
+- Contribution graph if available
+- Public activity overview
+
+Use caching and fallback data.
+
+Never fabricate contribution statistics or repository metrics.
+
+Never expose private API tokens.
+
+---
+
+# 15. CONTACT AND PROFESSIONAL OPPORTUNITIES
+
+Heading:
+
+LET'S BUILD SOMETHING MEANINGFUL.
+
+Supporting text:
+
+I am interested in connecting with cybersecurity professionals, security researchers, SOC teams, developers, technology organizations, and people building innovative software systems.
+
+Create professional contact paths for:
+
+- Red Team and VAPT opportunities
+- SOC and Blue Team opportunities
+- DFIR and threat intelligence opportunities
+- Cybersecurity engineering opportunities
+- Application security opportunities
+- AI and software engineering collaborations
+- Research and hackathon collaborations
+
+Contact details:
+
+Email: mukul.crm22@gmail.com
+
+LinkedIn: https://www.linkedin.com/in/mukul-sharma-804148326
+
+GitHub: https://github.com/mukul22-commits
+
+Build a working contact form with validation.
+
+If there is no backend email provider, use a clearly explained mailto fallback.
+
+Do not display fake form submission success.
+
+---
+
+# 16. ADVANCED INTERACTIVE WEBSITE FEATURES
+
+Implement these features as part of the complete experience.
+
+1. Interactive Red Team / Blue Team / Engineering mode switcher.
+2. Dynamic hero visual that changes with the selected domain.
+3. Advanced project filtering.
+4. Expandable project detail modals.
+5. Interactive architecture diagrams.
+6. Searchable project explorer.
+7. Technical skill explorer.
+8. Interactive experience timeline.
+9. Certification and CTF explorer.
+10. Career roadmap selector.
+11. GitHub activity integration.
+12. Three-track resume download selector.
+13. Animated technical network background.
+14. Scroll-based section transitions.
+15. Responsive navigation.
+16. Contact form validation.
+17. Copy-email functionality.
+18. Back-to-top navigation.
+19. Dark futuristic visual theme.
+20. Accessibility controls and reduced-motion support.
+
+Add a global command palette, activated by Ctrl+K or Cmd+K, that allows visitors to navigate to sections, search projects, and access contact and resume actions.
+
+Add a searchable project directory with keyboard support.
+
+Every interaction must have a real working behavior.
+
+---
+
+# 17. NAVIGATION ARCHITECTURE
+
+Use this primary navigation:
+
+- Home
+- About
+- Cybersecurity
+- Projects
+- Skills
+- Experience
+- Achievements
+- Roadmap
+- Contact
+
+Add a clear Resume button.
+
+On mobile, use a polished responsive navigation drawer.
+
+---
+
+# 18. TECHNICAL IMPLEMENTATION
+
+Preserve the existing project stack:
+
+- React 19
+- TypeScript
+- Vite 8
+- Tailwind CSS v4
+- Lucide React
+- Custom Canvas and SVG visualizations
+
+Use Motion or Framer Motion only if already installed or if a justified dependency is required.
+
+Use modular components and centralized portfolio data.
+
+Recommended additional components:
+
+- CareerModeSwitcher.tsx
+- CybersecurityExplorer.tsx
+- CareerRoadmap.tsx
+- ProjectSearch.tsx
+- ArchitectureLab.tsx
+- GlobalCommandPalette.tsx
+- InterestExplorer.tsx
+- SkillExplorer.tsx
+- ProjectCategoryTabs.tsx
+
+Do not add unnecessary dependencies.
+
+Keep the website performant, maintainable, responsive, and accessible.
+
+---
+
+# 19. STRICT CONTENT INTEGRITY
+
+Mandatory:
+
+- Do not invent experience.
+- Do not invent awards.
+- Do not invent certifications.
+- Do not invent GitHub repositories.
+- Do not fabricate project functionality.
+- Do not invent performance statistics.
+- Do not claim government deployment.
+- Do not claim professional SOC deployment.
+- Do not claim expert-level penetration testing.
+- Do not present early-stage projects as completed products.
+- Do not present ISC2 Candidate status as a certification.
+- Do not imply CTF participation means winning.
+- Clearly distinguish ongoing, completed, experimental, and planned projects.
+
+Use honest, professional language.
+
+---
+
+# 20. FINAL IMPLEMENTATION AND VERIFICATION
+
+Do not stop at a visual mockup.
+
+First inspect the entire existing repository and understand the current implementation.
+
+Then:
+
+1. Map existing components and functionality.
+2. Identify what can be preserved.
+3. Expand the centralized portfolio data.
+4. Implement the three cybersecurity identity modes.
+5. Add every project.
+6. Add the interactive career roadmap.
+7. Build the project architecture explorer.
+8. Add the command palette.
+9. Upgrade the design and interactions.
+10. Optimize responsive layouts.
+11. Test every interaction.
+12. Run TypeScript checks.
+13. Run the production build.
+14. Fix all reproducible errors.
+15. Test the website at desktop, tablet, and mobile sizes.
+
+Preserve working functionality throughout the upgrade.
+
+### FINAL DELIVERABLE
+
+Return:
+
+- Complete upgraded website.
+- Updated source code.
+- Updated project data.
+- Final component structure.
+- All implemented interactions.
+- Functional verification results.
+- TypeScript check result.
+- Production build result.
+- Remaining configuration requirements.
+- Deployment instructions.
+
+The final result must be a futuristic, premium, highly interactive personal technology portfolio that presents Mukul Sharma as a developing cybersecurity professional with interests across Red Team, Blue Team, DFIR, Threat Intelligence, Cybersecurity Engineering, Application Security, AI, and Software Development.
+
+**The website must tell one complete story: I explore how systems are attacked, understand how threats are detected, and build intelligent and secure systems to solve real problems.**

@@ -1,0 +1,5 @@
+# Configure your production sitemap URL before deployment
+User-agent: *
+Allow: /
+
+# Sitemap: https://your-domain.example/sitemap.xml
