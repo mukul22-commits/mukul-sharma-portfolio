@@ -4,8 +4,8 @@ import { PROJECT_FILTERS, PROJECTS } from '../data/portfolio';
 import { CareerMode, ProjectCategory, ProjectItem } from '../types/portfolio';
 import { isSafeExternalUrl } from '../utils/security';
 import { ProjectCategoryTabs } from './ProjectCategoryTabs';
-import { ProjectSchematic } from './ProjectSchematic';
 import { ProjectSearch } from './ProjectSearch';
+import { ProjectVisual } from './ProjectVisual';
 
 interface ProjectsSectionProps {
   activeCategory: ProjectCategory;
@@ -84,23 +84,44 @@ export function ProjectsSection({
     });
   }, [activeCategory, searchQuery, highlightedSkill]);
 
+  const isEditorialBento =
+    activeCategory === 'All Projects' &&
+    !searchQuery.trim() &&
+    !highlightedSkill;
+
+  const getSpanClass = (project: ProjectItem): string => {
+    if (!isEditorialBento) return 'md:col-span-6 lg:col-span-4';
+    if (project.id === 'vyom-os') return 'md:col-span-12 lg:col-span-7';
+    if (project.id === 'cyberintelx') return 'md:col-span-12 lg:col-span-5';
+    if (project.featuredLayout === 'wide') return 'md:col-span-6 lg:col-span-6';
+    return 'md:col-span-6 lg:col-span-4';
+  };
+
+  const getAspectClass = (project: ProjectItem): string => {
+    if (!isEditorialBento) return 'aspect-[16/10]';
+    if (project.id === 'vyom-os') return 'aspect-[16/9]';
+    if (project.id === 'cyberintelx') return 'aspect-[16/10] lg:aspect-[4/3]';
+    if (project.featuredLayout === 'wide') return 'aspect-[16/10]';
+    return 'aspect-[16/10]';
+  };
+
   return (
     <section
       id="projects"
       aria-labelledby="projects-heading"
-      className="border-b border-slate-800/70 py-16 sm:py-20"
+      className="border-b border-slate-800/70 py-16 sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p className="font-mono text-xs text-slate-400">
-              03. Complete Project Ecosystem
+              03. Visual Project Gallery
             </p>
             <h2
               id="projects-heading"
               className="mt-2 font-display text-3xl font-bold tracking-tight text-white text-balance sm:text-4xl"
             >
-              Security Tools, Forensics Platforms &amp; AI Systems
+              Security Platforms, Forensics Tools &amp; AI Environments
             </h2>
           </div>
 
@@ -136,7 +157,7 @@ export function ProjectsSection({
           </div>
         )}
 
-        {/* Project Grid */}
+        {/* Asymmetric Editorial Gallery */}
         {filteredProjects.length === 0 ? (
           <div className="mt-10 rounded-2xl border border-slate-800 bg-[#0A101D] p-10 text-center">
             <p className="font-display text-lg font-semibold text-white">
@@ -158,28 +179,34 @@ export function ProjectsSection({
             </button>
           </div>
         ) : (
-          <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-12">
             {filteredProjects.map((project) => {
               const hasGitHub = isSafeExternalUrl(project.githubUrl);
               const isModeMatch = project.relatedModes.includes(activeMode.id);
+              const isFlagship =
+                isEditorialBento &&
+                (project.featuredLayout === 'hero' ||
+                  project.featuredLayout === 'wide');
 
               return (
                 <article
                   key={project.id}
-                  className="flex flex-col justify-between rounded-2xl border border-slate-800/90 bg-[#0A101D] p-6 transition-colors duration-150 hover:border-slate-700"
+                  className={`${getSpanClass(
+                    project,
+                  )} flex flex-col justify-between rounded-2xl border border-slate-800/90 bg-[#0A101D] p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-700 sm:p-6`}
                   style={
                     isModeMatch
-                      ? { borderColor: `${activeMode.accentHex}44` }
+                      ? { borderColor: `${activeMode.accentHex}4D` }
                       : undefined
                   }
                 >
                   <div>
-                    <ProjectSchematic
+                    <ProjectVisual
                       project={project}
                       accentHex={activeMode.accentHex}
+                      aspectClass={getAspectClass(project)}
                     />
 
-                    {/* Clean unboxed metadata line */}
                     <div className="mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-400">
                       <span className="font-mono tabular-nums text-slate-300">
                         {project.number}
@@ -188,7 +215,11 @@ export function ProjectsSection({
                       <span>{project.status}</span>
                     </div>
 
-                    <h3 className="mt-2 font-display text-xl font-semibold tracking-tight text-white">
+                    <h3
+                      className={`mt-2 font-display font-semibold tracking-tight text-white ${
+                        isFlagship ? 'text-2xl' : 'text-xl'
+                      }`}
+                    >
                       {project.name}
                     </h3>
 
@@ -218,7 +249,7 @@ export function ProjectsSection({
                         onClick={() => onOpenProject(project)}
                         className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900/90 px-3.5 py-2 text-xs font-semibold text-white transition-colors hover:border-slate-500 hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-cyan-400"
                       >
-                        <span>Details</span>
+                        <span>Inspect Project</span>
                         <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                       </button>
 

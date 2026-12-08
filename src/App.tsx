@@ -12,6 +12,7 @@ import { HeroSection } from './components/HeroSection';
 import { InterestExplorer } from './components/InterestExplorer';
 import { NAV_ITEMS, Navbar } from './components/Navbar';
 import { ProjectsSection } from './components/ProjectsSection';
+import { ScrollReveal } from './components/ScrollReveal';
 import { SkillExplorer } from './components/SkillExplorer';
 import { ARCHITECTURE_PIPELINES, CAREER_MODES, PROJECTS } from './data/portfolio';
 import { CareerModeId, ProjectCategory, ProjectItem } from './types/portfolio';
@@ -170,58 +171,80 @@ export default function App() {
           reducedMotion={reducedMotion}
         />
 
-        <AboutSection
-          activeMode={activeMode}
-          onSelectProject={handleOpenProjectById}
-        />
+        <ScrollReveal reducedMotion={reducedMotion}>
+          <AboutSection
+            activeMode={activeMode}
+            onSelectProject={handleOpenProjectById}
+          />
+        </ScrollReveal>
 
-        <CybersecurityExplorer
-          activeModeId={activeModeId}
-          onSelectMode={setActiveModeId}
-          onSelectProject={handleOpenProjectById}
-        />
+        <ScrollReveal reducedMotion={reducedMotion}>
+          <CybersecurityExplorer
+            activeModeId={activeModeId}
+            onSelectMode={setActiveModeId}
+            onSelectProject={handleOpenProjectById}
+          />
+        </ScrollReveal>
 
-        <ProjectsSection
-          activeCategory={projectCategory}
-          onSelectCategory={setProjectCategory}
-          searchQuery={projectSearchQuery}
-          onSearchChange={setProjectSearchQuery}
-          activeMode={activeMode}
-          highlightedSkill={highlightedSkill}
-          onClearSkillHighlight={() => setHighlightedSkill(null)}
-          onOpenProject={setSelectedProject}
-          onInspectArchitecture={handleInspectArchitecture}
-        />
+        <ScrollReveal reducedMotion={reducedMotion}>
+          <ProjectsSection
+            activeCategory={projectCategory}
+            onSelectCategory={setProjectCategory}
+            searchQuery={projectSearchQuery}
+            onSearchChange={setProjectSearchQuery}
+            activeMode={activeMode}
+            highlightedSkill={highlightedSkill}
+            onClearSkillHighlight={() => setHighlightedSkill(null)}
+            onOpenProject={setSelectedProject}
+            onInspectArchitecture={handleInspectArchitecture}
+          />
+        </ScrollReveal>
 
-        <ArchitectureLab
-          activeMode={activeMode}
-          selectedArchitectureId={selectedArchitectureId}
-          onSelectArchitectureId={setSelectedArchitectureId}
-        />
+        <ScrollReveal reducedMotion={reducedMotion}>
+          <ArchitectureLab
+            activeMode={activeMode}
+            selectedArchitectureId={selectedArchitectureId}
+            onSelectArchitectureId={setSelectedArchitectureId}
+          />
+        </ScrollReveal>
 
-        <SkillExplorer
-          activeMode={activeMode}
-          onSelectSkillForProjects={handleSelectSkillForProjects}
-          onOpenProjectById={handleOpenProjectById}
-        />
+        <ScrollReveal reducedMotion={reducedMotion}>
+          <SkillExplorer
+            activeMode={activeMode}
+            onSelectSkillForProjects={handleSelectSkillForProjects}
+            onOpenProjectById={handleOpenProjectById}
+          />
+        </ScrollReveal>
 
-        <InterestExplorer activeMode={activeMode} />
+        <ScrollReveal reducedMotion={reducedMotion}>
+          <InterestExplorer activeMode={activeMode} />
+        </ScrollReveal>
 
-        <ExperienceSection
-          activeMode={activeMode}
-          onOpenProjectById={handleOpenProjectById}
-        />
+        <ScrollReveal reducedMotion={reducedMotion}>
+          <ExperienceSection
+            activeMode={activeMode}
+            onOpenProjectById={handleOpenProjectById}
+          />
+        </ScrollReveal>
 
-        <AchievementsSection activeMode={activeMode} />
+        <ScrollReveal reducedMotion={reducedMotion}>
+          <AchievementsSection activeMode={activeMode} />
+        </ScrollReveal>
 
-        <CareerRoadmap
-          activeMode={activeMode}
-          onSelectMode={setActiveModeId}
-        />
+        <ScrollReveal reducedMotion={reducedMotion}>
+          <CareerRoadmap
+            activeMode={activeMode}
+            onSelectMode={setActiveModeId}
+          />
+        </ScrollReveal>
 
-        <GitHubSection activeMode={activeMode} />
+        <ScrollReveal reducedMotion={reducedMotion}>
+          <GitHubSection activeMode={activeMode} />
+        </ScrollReveal>
 
-        <ContactSection activeMode={activeMode} />
+        <ScrollReveal reducedMotion={reducedMotion}>
+          <ContactSection activeMode={activeMode} />
+        </ScrollReveal>
       </main>
 
       <Footer

@@ -3,12 +3,9 @@ export type CareerModeId = 'red-team' | 'blue-team' | 'engineer';
 export type ProjectCategory =
   | 'All Projects'
   | 'Red Team'
-  | 'Blue Team'
-  | 'DFIR'
-  | 'Threat Intelligence'
-  | 'Application Security'
-  | 'AI & Engineering'
-  | 'Cryptography';
+  | 'Blue Team / DFIR'
+  | 'Security Engineering'
+  | 'AI & Intelligent Systems';
 
 export type ProjectStatus =
   | 'Interactive Beta / Ongoing Development'
@@ -20,6 +17,18 @@ export type ProjectStatus =
   | 'Early-Stage Development / Specification'
   | 'Product Planning & Development'
   | 'Development / Hackathon Project';
+
+export type ProjectVisualVariant =
+  | 'image-cover'
+  | 'athena-agents'
+  | 'ctf-workspace'
+  | 'bughunter-policy'
+  | 'sarathi-core'
+  | 'briefready-diff'
+  | 'image-cipher'
+  | 'password-entropy'
+  | 'scapy-packets'
+  | 'bandit-ast';
 
 export interface CareerMode {
   id: CareerModeId;
@@ -36,6 +45,7 @@ export interface CareerMode {
   featuredProjectIds: string[];
   networkTitle: string;
   networkNodes: string[];
+  terminalPreview: string[];
 }
 
 export interface JourneyPath {
@@ -70,6 +80,11 @@ export interface ProjectItem {
   relatedModes: CareerModeId[];
   status: ProjectStatus;
   statusTone: 'active' | 'beta' | 'early' | 'completed';
+  featuredLayout: 'hero' | 'wide' | 'standard';
+  coverImage?: string;
+  coverAlt?: string;
+  visualKind: 'concept-render' | 'concept-mockup';
+  visualVariant: ProjectVisualVariant;
   shortDescription: string;
   fullDescription: string;
   technologies: string[];
@@ -89,6 +104,7 @@ export interface ExperienceItem {
   summary: string;
   highlights: string[];
   relatedProjectIds: string[];
+  visualCaption: string;
 }
 
 export interface CertificationItem {

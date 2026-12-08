@@ -1,5 +1,14 @@
 import { useState } from 'react';
-import { ArrowUpRight } from 'lucide-react';
+import {
+  Activity,
+  ArrowUpRight,
+  Code2,
+  Cpu,
+  Crosshair,
+  Layers,
+  Lock,
+  Shield,
+} from 'lucide-react';
 import { PROJECTS, SKILL_GROUPS } from '../data/portfolio';
 import { CareerMode } from '../types/portfolio';
 
@@ -8,6 +17,16 @@ interface SkillExplorerProps {
   onSelectSkillForProjects: (skillName: string) => void;
   onOpenProjectById: (projectId: string) => void;
 }
+
+const GROUP_ICONS: Record<string, typeof Code2> = {
+  programming: Code2,
+  cybersecurity: Shield,
+  'offensive-tools': Crosshair,
+  'defensive-security': Activity,
+  development: Layers,
+  'ai-systems': Cpu,
+  'secure-systems': Lock,
+};
 
 export function SkillExplorer({
   activeMode,
@@ -28,33 +47,33 @@ export function SkillExplorer({
   const connectedProjects = PROJECTS.filter((p) =>
     activeSkill.relatedProjectIds.includes(p.id),
   );
+  const ActiveGroupIcon = GROUP_ICONS[activeGroup.id] ?? Shield;
 
   return (
     <section
       id="skills"
       aria-labelledby="skills-heading"
-      className="border-b border-slate-800/70 py-16 sm:py-20"
+      className="border-b border-slate-800/70 py-16 sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p className="font-mono text-xs text-slate-400">
-              05. Technical Skills Explorer
+              05. Technical Skills &amp; Exposure
             </p>
             <h2
               id="skills-heading"
               className="mt-2 font-display text-3xl font-bold tracking-tight text-white text-balance sm:text-4xl"
             >
-              Tools, Languages &amp; Practical Exposure
+              Tools, Languages &amp; Security Foundations
             </h2>
           </div>
           <p className="max-w-xl text-sm leading-relaxed text-slate-400">
-            Organized by practical application across projects, labs, and internships.
-            Click any skill to inspect connected projects.
+            Organized by practical project and lab exposure rather than arbitrary skill
+            bars. Select a skill to inspect connected builds.
           </p>
         </div>
 
-        {/* Category Tabs */}
         <div
           role="tablist"
           aria-label="Skill categories"
@@ -62,6 +81,7 @@ export function SkillExplorer({
         >
           {SKILL_GROUPS.map((group) => {
             const isActive = group.id === activeGroup.id;
+            const Icon = GROUP_ICONS[group.id] ?? Shield;
             return (
               <button
                 key={group.id}
@@ -72,7 +92,7 @@ export function SkillExplorer({
                   setSelectedGroupId(group.id);
                   setSelectedSkillName(group.skills[0].name);
                 }}
-                className={`min-h-[40px] rounded-xl border px-4 py-2 text-xs font-semibold transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-cyan-400 ${
+                className={`inline-flex min-h-[40px] items-center gap-2 rounded-xl border px-3.5 py-2 text-xs font-semibold transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-cyan-400 ${
                   isActive
                     ? 'border-transparent text-slate-950'
                     : 'border-slate-800 bg-[#0A101D] text-slate-300 hover:border-slate-700 hover:text-white'
@@ -81,21 +101,30 @@ export function SkillExplorer({
                   isActive ? { backgroundColor: activeMode.accentHex } : undefined
                 }
               >
-                {group.title}
+                <Icon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                <span>{group.title}</span>
               </button>
             );
           })}
         </div>
 
-        {/* Skill Map & Connected Projects */}
         <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-12">
           <div className="rounded-2xl border border-slate-800/90 bg-[#0A101D] p-6 lg:col-span-7">
-            <h3 className="font-display text-lg font-semibold text-white">
-              {activeGroup.title}
-            </h3>
-            <p className="mt-1 text-xs leading-relaxed text-slate-400 sm:text-sm">
-              {activeGroup.description}
-            </p>
+            <div className="flex items-center gap-3">
+              <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-800 bg-slate-900">
+                <ActiveGroupIcon
+                  className="h-4 w-4"
+                  style={{ color: activeMode.accentHex }}
+                  aria-hidden="true"
+                />
+              </div>
+              <div>
+                <h3 className="font-display text-lg font-semibold text-white">
+                  {activeGroup.title}
+                </h3>
+                <p className="text-xs text-slate-400">{activeGroup.description}</p>
+              </div>
+            </div>
 
             <div className="mt-5 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
               {activeGroup.skills.map((skill) => {
@@ -133,7 +162,6 @@ export function SkillExplorer({
             </div>
           </div>
 
-          {/* Connected Projects Panel */}
           <div className="flex flex-col justify-between rounded-2xl border border-slate-800/90 bg-[#0A101D] p-6 lg:col-span-5">
             <div>
               <p className="font-mono text-xs text-slate-400">Skill Connection</p>

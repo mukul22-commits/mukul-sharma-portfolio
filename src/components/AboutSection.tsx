@@ -1,6 +1,11 @@
 import { useState } from 'react';
 import { ArrowUpRight, GraduationCap, MapPin, Shield } from 'lucide-react';
-import { JOURNEY_PATHS, PERSONAL_INFO, PROJECTS } from '../data/portfolio';
+import {
+  JOURNEY_PATHS,
+  PERSONAL_INFO,
+  PORTFOLIO_ASSETS,
+  PROJECTS,
+} from '../data/portfolio';
 import { CareerMode } from '../types/portfolio';
 
 interface AboutSectionProps {
@@ -10,6 +15,8 @@ interface AboutSectionProps {
 
 export function AboutSection({ activeMode, onSelectProject }: AboutSectionProps) {
   const [selectedPathId, setSelectedPathId] = useState<string>(JOURNEY_PATHS[0].id);
+  const [portraitFailed, setPortraitFailed] = useState(false);
+
   const selectedPath =
     JOURNEY_PATHS.find((p) => p.id === selectedPathId) ?? JOURNEY_PATHS[0];
   const connectedProjects = PROJECTS.filter((p) =>
@@ -20,49 +27,60 @@ export function AboutSection({ activeMode, onSelectProject }: AboutSectionProps)
     <section
       id="about"
       aria-labelledby="about-heading"
-      className="border-b border-slate-800/70 py-16 sm:py-20"
+      className="border-b border-slate-800/70 py-16 sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
-          {/* Left: Narrative + Personal Identity Card */}
-          <div className="lg:col-span-5">
-            <p className="font-mono text-xs text-slate-400">01. About &amp; Technical Journey</p>
-            <h2
-              id="about-heading"
-              className="mt-2 font-display text-3xl font-bold tracking-tight text-white text-balance sm:text-4xl"
-            >
-              Beyond a Single Domain.
-            </h2>
+        <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12 lg:gap-12">
+          {/* Left Column: Framed Editorial Portrait & Identity Composition */}
+          <div className="flex flex-col justify-between gap-6 lg:col-span-5">
+            <figure className="group relative overflow-hidden rounded-2xl border border-slate-800/90 bg-[#0A101D]">
+              <div className="relative aspect-[4/3] w-full overflow-hidden sm:aspect-[3/4] sm:max-h-[430px]">
+                {!portraitFailed ? (
+                  <img
+                    src={PORTFOLIO_ASSETS.aboutEngineerLab}
+                    alt="Conceptual dark cybersecurity and AI engineering research workspace with dual telemetry displays"
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    onError={() => setPortraitFailed(true)}
+                    className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.02]"
+                  />
+                ) : (
+                  <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-slate-900 via-[#0B1325] to-[#060911] p-8">
+                    <Shield
+                      className="h-14 w-14 text-slate-600"
+                      aria-hidden="true"
+                    />
+                  </div>
+                )}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#060911] via-[#060911]/35 to-transparent"
+                />
 
-            <div className="mt-5 space-y-4 text-sm leading-relaxed text-slate-300 sm:text-base">
-              <p>
-                I am pursuing a B.Tech in Computer Science and Engineering with a
-                specialization in Cyber Security and AI at GLA University (2024–2028).
-              </p>
-              <p>
-                My journey is driven by curiosity about how digital systems are built, how
-                vulnerabilities emerge, how threats can be investigated, and how secure
-                engineering makes software more reliable.
-              </p>
-              <p>
-                I believe cybersecurity should never be treated as an isolated add-on. The
-                strongest engineering combines offensive awareness, defensive visibility,
-                and security-conscious architecture from the start.
-              </p>
-            </div>
-
-            {/* Clean Personal & Academic Identity Card */}
-            <div className="mt-8 rounded-2xl border border-slate-800/90 bg-[#0A101D] p-6">
-              <div className="flex items-start justify-between gap-4 border-b border-slate-800/80 pb-4">
-                <div>
-                  <h3 className="font-display text-lg font-semibold text-white">
+                <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
+                  <p className="font-mono text-[11px] text-slate-300">
+                    Research Lab Aesthetic · Conceptual Visual
+                  </p>
+                  <p className="mt-1 font-display text-xl font-bold text-white">
                     {PERSONAL_INFO.name}
-                  </h3>
-                  <p className="mt-0.5 text-xs text-slate-400">
-                    {PERSONAL_INFO.primaryHeadline}
+                  </p>
+                  <p className="mt-0.5 text-xs text-slate-300">
+                    {PERSONAL_INFO.education.degree} · {PERSONAL_INFO.education.specialization}
                   </p>
                 </div>
-                <Shield
+              </div>
+            </figure>
+
+            {/* Personal Identity Specification Card */}
+            <div className="rounded-2xl border border-slate-800/90 bg-[#0A101D] p-6">
+              <div className="flex items-start justify-between gap-4 border-b border-slate-800/80 pb-4">
+                <div>
+                  <p className="font-mono text-xs text-slate-400">Profile Details</p>
+                  <h3 className="mt-1 font-display text-lg font-semibold text-white">
+                    Academic &amp; Engineering Focus
+                  </h3>
+                </div>
+                <GraduationCap
                   className="h-5 w-5 shrink-0"
                   style={{ color: activeMode.accentHex }}
                   aria-hidden="true"
@@ -77,43 +95,59 @@ export function AboutSection({ activeMode, onSelectProject }: AboutSectionProps)
                   </dd>
                 </div>
                 <div className="flex items-start justify-between gap-4">
-                  <dt className="text-slate-400">Degree</dt>
-                  <dd className="text-right font-medium text-slate-200">
-                    {PERSONAL_INFO.education.degree}
-                  </dd>
-                </div>
-                <div className="flex items-start justify-between gap-4">
-                  <dt className="text-slate-400">Specialization</dt>
+                  <dt className="text-slate-400">Program</dt>
                   <dd className="text-right font-medium text-slate-200">
                     {PERSONAL_INFO.education.specialization}
                   </dd>
                 </div>
                 <div className="flex items-start justify-between gap-4">
-                  <dt className="text-slate-400">Duration</dt>
+                  <dt className="text-slate-400">Cohort</dt>
                   <dd className="font-mono text-right text-slate-200 tabular-nums">
                     {PERSONAL_INFO.education.duration}
                   </dd>
                 </div>
                 <div className="flex items-start justify-between gap-4">
-                  <dt className="text-slate-400">Base</dt>
+                  <dt className="text-slate-400">Location</dt>
                   <dd className="inline-flex items-center gap-1.5 text-right text-slate-200">
                     <MapPin className="h-3.5 w-3.5 text-slate-400" aria-hidden="true" />
                     <span>{PERSONAL_INFO.location}</span>
                   </dd>
                 </div>
               </dl>
-
-              <div className="mt-5 flex items-center gap-2 border-t border-slate-800/80 pt-4 text-xs text-slate-400">
-                <GraduationCap className="h-4 w-4 text-slate-400" aria-hidden="true" />
-                <span>
-                  Focus: Offensive Security · Defensive DFIR · AI &amp; Secure Engineering
-                </span>
-              </div>
             </div>
           </div>
 
-          {/* Right: 10-Path Interactive Technical Journey */}
-          <div className="flex flex-col justify-between lg:col-span-7">
+          {/* Right Column: Narrative + Interactive 10-Path Journey */}
+          <div className="flex flex-col justify-between gap-8 lg:col-span-7">
+            <div>
+              <p className="font-mono text-xs text-slate-400">
+                01. About &amp; Technical Journey
+              </p>
+              <h2
+                id="about-heading"
+                className="mt-2 font-display text-3xl font-bold tracking-tight text-white text-balance sm:text-4xl"
+              >
+                Beyond a Single Domain.
+              </h2>
+
+              <div className="mt-5 space-y-4 text-sm leading-relaxed text-slate-300 sm:text-base">
+                <p>
+                  I am pursuing a B.Tech in Computer Science and Engineering with a
+                  specialization in Cyber Security and AI at GLA University (2024–2028).
+                </p>
+                <p>
+                  My journey is driven by curiosity about how digital systems are built, how
+                  vulnerabilities emerge, how threats can be investigated, and how secure
+                  engineering makes software more reliable.
+                </p>
+                <p>
+                  I believe the strongest cybersecurity professionals understand both how
+                  systems fail under adversarial pressure and how resilient software should
+                  be architected from first principles.
+                </p>
+              </div>
+            </div>
+
             <div className="rounded-2xl border border-slate-800/90 bg-[#0A101D] p-6 sm:p-8">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800/80 pb-4">
                 <div>
@@ -121,7 +155,7 @@ export function AboutSection({ activeMode, onSelectProject }: AboutSectionProps)
                     Interactive Technical Journey
                   </h3>
                   <p className="mt-1 text-xs text-slate-400">
-                    Select any discipline below to inspect related interests, tools, and projects.
+                    Select any discipline to explore related interests, tools, and projects.
                   </p>
                 </div>
                 <span className="font-mono text-xs text-slate-400 tabular-nums">
@@ -158,7 +192,6 @@ export function AboutSection({ activeMode, onSelectProject }: AboutSectionProps)
                 })}
               </div>
 
-              {/* Selected Path Details */}
               <div className="mt-6 border-t border-slate-800/80 pt-6">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <h4 className="font-display text-xl font-semibold text-white">

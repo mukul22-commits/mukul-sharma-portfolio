@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { ExternalLink, Layers, ShieldAlert, X } from 'lucide-react';
 import { CareerMode, ProjectItem } from '../types/portfolio';
 import { isSafeExternalUrl } from '../utils/security';
+import { ProjectVisual } from './ProjectVisual';
 
 interface ProjectModalProps {
   project: ProjectItem | null;
@@ -73,7 +74,7 @@ export function ProjectModal({
 
       <div
         ref={dialogRef}
-        className="relative z-10 max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-slate-800 bg-[#0A101D] p-6 shadow-2xl sm:p-8"
+        className="relative z-10 max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-2xl border border-slate-800 bg-[#0A101D] p-6 shadow-2xl sm:p-8"
       >
         <div className="flex items-start justify-between gap-4 border-b border-slate-800/80 pb-5">
           <div>
@@ -104,6 +105,13 @@ export function ProjectModal({
         </div>
 
         <div className="mt-6 space-y-6">
+          {/* Featured Project Visual Preview */}
+          <ProjectVisual
+            project={project}
+            accentHex={activeMode.accentHex}
+            aspectClass="aspect-[16/9]"
+          />
+
           <div>
             <h4 className="font-mono text-xs text-slate-400">Overview</h4>
             <p className="mt-2 text-sm leading-relaxed text-slate-200 sm:text-base">

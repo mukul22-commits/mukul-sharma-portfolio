@@ -14,14 +14,21 @@ import {
   SkillGroup,
 } from '../types/portfolio';
 
+export const PORTFOLIO_ASSETS = {
+  heroCyberCore: '/src/assets/images/hero_cyber_core_1796755548575.jpg',
+  aboutEngineerLab: '/src/assets/images/about_engineer_lab_1796755552215.jpg',
+  projectVyomOs: '/src/assets/images/project_vyom_os_1796755550866.jpg',
+  projectCyberIntelX: '/src/assets/images/project_cyberintelx_1796755551931.jpg',
+  projectWindowsDfir: '/src/assets/images/project_windows_dfir_1796755552398.jpg',
+  projectSentinelIds: '/src/assets/images/project_sentinel_ids_1796755552986.jpg',
+};
+
 export const PORTFOLIO_CONFIG = {
-  // Configurable availability status (does not claim active employment unless set)
   availability: {
     showNotice: true,
     label: 'Open to cybersecurity & software engineering collaborations',
     configurableNote: 'Status configurable in portfolio data',
   },
-  // Configurable production domain placeholder (replace when deploying to custom domain)
   productionDomain: null as string | null,
 };
 
@@ -56,7 +63,7 @@ export const CAREER_MODES: CareerMode[] = [
     shortTitle: 'Red Team',
     tagline: 'Offensive Security & Vulnerability Research',
     description:
-      'Exploring offensive security, ethical hacking, vulnerability assessment, penetration testing concepts, web application security, and static security review.',
+      'Exploring offensive security, ethical hacking, vulnerability assessment, penetration testing concepts, web application security, and static code review.',
     accentHex: '#F43F5E',
     secondaryHex: '#FB7185',
     ctaLabel: 'Explore Red Team Work',
@@ -84,6 +91,11 @@ export const CAREER_MODES: CareerMode[] = [
       'Static Scan / Bandit',
       'Auth Testing',
       'Remediation Notes',
+    ],
+    terminalPreview: [
+      'scope: authorized-research-only',
+      'static-analysis: bandit -r app.py',
+      'focus: OWASP Top 10 · auth boundaries · packet inspection',
     ],
   },
   {
@@ -122,15 +134,20 @@ export const CAREER_MODES: CareerMode[] = [
       'Detection Logic',
       'Investigation Report',
     ],
+    terminalPreview: [
+      'source: Security.evtx + PowerShell Operational',
+      'pipeline: parse -> normalize -> nested AND/OR rules',
+      'focus: IOC correlation · forensic timelines · IDS telemetry',
+    ],
   },
   {
     id: 'engineer',
     code: 'Mode 03',
-    title: 'Cybersecurity Engineer',
-    shortTitle: 'Engineer',
-    tagline: 'Secure Software & AI Systems',
+    title: 'Security Engineering + AI',
+    shortTitle: 'Security + AI',
+    tagline: 'Secure Software, Cryptography & AI Systems',
     description:
-      'Building security-focused applications, intelligent automation, passkey & cryptographic authentication, and modern full-stack AI-assisted software systems.',
+      'Building security-focused applications, passkey & cryptographic authentication, consent-aware AI architectures, and modern full-stack software systems.',
     accentHex: '#06B6D4',
     secondaryHex: '#8B5CF6',
     ctaLabel: 'Explore Engineering Work',
@@ -154,6 +171,11 @@ export const CAREER_MODES: CareerMode[] = [
       'API Boundary',
       'Multi-Agent Flow',
       'Consent Gate',
+    ],
+    terminalPreview: [
+      'auth: WebAuthn passkeys + short-lived HttpOnly sessions',
+      'vault: AES-256-GCM client-side Web Crypto boundary',
+      'focus: spatial AI workspace · multi-agent workflows',
     ],
   },
 ];
@@ -366,7 +388,7 @@ export const DOMAIN_PATHWAYS: DomainPathway[] = [
   },
   {
     id: 'engineer',
-    label: 'C. Cybersecurity Engineer — Product Security / Secure Software / AI Security',
+    label: 'C. Security Engineering + AI — Product Security & Intelligent Systems',
     headline: 'Engineer Secure Systems. Create Intelligent Products.',
     description:
       'I am interested in developing secure software, designing security-conscious application architecture, integrating AI into useful products, and building practical tools that combine engineering and cybersecurity.',
@@ -425,12 +447,9 @@ export const DOMAIN_PATHWAYS: DomainPathway[] = [
 export const PROJECT_FILTERS: ProjectCategory[] = [
   'All Projects',
   'Red Team',
-  'Blue Team',
-  'DFIR',
-  'Threat Intelligence',
-  'Application Security',
-  'AI & Engineering',
-  'Cryptography',
+  'Blue Team / DFIR',
+  'Security Engineering',
+  'AI & Intelligent Systems',
 ];
 
 export const PROJECTS: ProjectItem[] = [
@@ -439,10 +458,16 @@ export const PROJECTS: ProjectItem[] = [
     number: '01',
     name: 'VYOM-OS',
     category: 'AI Operating System / Secure Software Engineering',
-    filterCategories: ['AI & Engineering', 'Application Security', 'Cryptography'],
+    filterCategories: ['Security Engineering', 'AI & Intelligent Systems'],
     relatedModes: ['engineer'],
     status: 'Interactive Beta / Ongoing Development',
     statusTone: 'beta',
+    featuredLayout: 'hero',
+    coverImage: PORTFOLIO_ASSETS.projectVyomOs,
+    coverAlt:
+      'Conceptual 3D visualization of VYOM-OS spatial glass workspace with biometric passkey prism and gesture tracking vectors',
+    visualKind: 'concept-render',
+    visualVariant: 'image-cover',
     shortDescription:
       'A futuristic spatial AI operating environment combining intelligent assistance, gesture interaction, passkey authentication, and an encrypted client vault.',
     fullDescription:
@@ -465,10 +490,16 @@ export const PROJECTS: ProjectItem[] = [
     number: '02',
     name: 'CyberIntelX',
     category: 'Cybercrime Intelligence / Threat Monitoring',
-    filterCategories: ['Threat Intelligence', 'Blue Team', 'AI & Engineering'],
+    filterCategories: ['Blue Team / DFIR', 'AI & Intelligent Systems'],
     relatedModes: ['blue-team', 'engineer'],
     status: 'Ongoing Development',
     statusTone: 'active',
+    featuredLayout: 'hero',
+    coverImage: PORTFOLIO_ASSETS.projectCyberIntelX,
+    coverAlt:
+      'Conceptual 3D cyber threat intelligence command map showing interconnected IOC correlation arcs on a midnight navy globe',
+    visualKind: 'concept-render',
+    visualVariant: 'image-cover',
     shortDescription:
       'A cybersecurity intelligence and threat-monitoring platform focused on threat analysis, cybercrime intelligence, investigation workflows, and risk visualization.',
     fullDescription:
@@ -492,10 +523,16 @@ export const PROJECTS: ProjectItem[] = [
     number: '03',
     name: 'Windows Log Investigation & Digital Forensics Platform',
     category: 'Blue Team / DFIR / Security Analytics',
-    filterCategories: ['DFIR', 'Blue Team'],
+    filterCategories: ['Blue Team / DFIR', 'Security Engineering'],
     relatedModes: ['blue-team', 'engineer'],
     status: 'Active Development',
     statusTone: 'active',
+    featuredLayout: 'wide',
+    coverImage: PORTFOLIO_ASSETS.projectWindowsDfir,
+    coverAlt:
+      'Conceptual isometric visualization of layered Windows Security.evtx forensic timelines and detection verification prisms',
+    visualKind: 'concept-render',
+    visualVariant: 'image-cover',
     shortDescription:
       'A Windows security log investigation platform supporting structured EVTX ingestion, normalization, nested detection logic, and forensic workflows.',
     fullDescription:
@@ -520,10 +557,16 @@ export const PROJECTS: ProjectItem[] = [
     number: '04',
     name: 'Sentinel IDS',
     category: 'Network Intrusion Detection / Network Security',
-    filterCategories: ['Blue Team', 'AI & Engineering'],
+    filterCategories: ['Blue Team / DFIR', 'Security Engineering'],
     relatedModes: ['blue-team', 'engineer'],
     status: 'In Development',
     statusTone: 'active',
+    featuredLayout: 'wide',
+    coverImage: PORTFOLIO_ASSETS.projectSentinelIds,
+    coverAlt:
+      'Conceptual 3D visualization of Sentinel IDS network traffic channels filtering packet streams through inspection gates',
+    visualKind: 'concept-render',
+    visualVariant: 'image-cover',
     shortDescription:
       'A network intrusion detection and monitoring engineering project exploring modern detection pipelines, time-series event storage, and security analytics.',
     fullDescription:
@@ -545,10 +588,13 @@ export const PROJECTS: ProjectItem[] = [
     number: '05',
     name: 'Athena X',
     category: 'Multi-Agent AI / Intelligent Applications',
-    filterCategories: ['AI & Engineering'],
+    filterCategories: ['AI & Intelligent Systems', 'Security Engineering'],
     relatedModes: ['engineer'],
     status: 'Ongoing Development',
     statusTone: 'active',
+    featuredLayout: 'standard',
+    visualKind: 'concept-mockup',
+    visualVariant: 'athena-agents',
     shortDescription:
       'An intelligent assistant project exploring multi-agent coordination workflows and AI-assisted productivity and security-oriented capabilities.',
     fullDescription:
@@ -564,124 +610,17 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: 'https://github.com/mukul22-commits/athena-x',
   },
   {
-    id: 'ctf-master',
-    number: '06',
-    name: 'CTF Master',
-    category: 'CTF Toolkit / Cybersecurity Learning',
-    filterCategories: ['Red Team', 'Application Security'],
-    relatedModes: ['red-team'],
-    status: 'Ongoing Development',
-    statusTone: 'active',
-    shortDescription:
-      'A cybersecurity toolkit and browser extension designed to organize CTF challenges, track notes, and streamline security learning workflows.',
-    fullDescription:
-      'CTF Master is being developed as a practical companion toolkit and browser extension to help organize Capture The Flag challenges, keep structured write-up notes, and support hands-on security study.',
-    technologies: ['Browser Extension', 'JavaScript', 'HTML', 'CSS'],
-    engineeringAreas: [
-      'Challenge organization workflows',
-      'Browser extension UI',
-      'CTF study & note structuring',
-    ],
-    githubUrl: null,
-  },
-  {
-    id: 'image-encryption-tool-pro',
-    number: '07',
-    name: 'ImageEncryptionToolPro',
-    category: 'Cryptography / Image Security / Digital Forensics',
-    filterCategories: ['Cryptography', 'DFIR'],
-    relatedModes: ['engineer', 'blue-team'],
-    status: 'Development',
-    statusTone: 'active',
-    shortDescription:
-      'A Python-based utility exploring image data obfuscation, encryption concepts, and digital forensics file-handling workflows.',
-    fullDescription:
-      'ImageEncryptionToolPro is a Python project built to explore how image buffers can be transformed, protected, and inspected within digital forensics and basic cryptographic learning exercises.',
-    technologies: ['Python', 'Image Processing'],
-    engineeringAreas: [
-      'Image encryption & transformation exploration',
-      'Digital forensics file-handling workflows',
-      'Reversible pixel/byte operations',
-    ],
-    integrityNote:
-      'Educational & development utility; not intended as independently audited production cryptography.',
-    githubUrl: null,
-  },
-  {
-    id: 'password-analyzer-pro',
-    number: '08',
-    name: 'PasswordAnalyzerPro',
-    category: 'Password Security / Security Analysis',
-    filterCategories: ['Application Security', 'Red Team', 'Blue Team'],
-    relatedModes: ['red-team', 'blue-team', 'engineer'],
-    status: 'Development',
-    statusTone: 'active',
-    shortDescription:
-      'A Python and Streamlit application exploring password-strength heuristics, composition checks, and user security awareness.',
-    fullDescription:
-      'PasswordAnalyzerPro evaluates structural password strength, entropy concepts, and common pattern weaknesses inside an interactive Streamlit interface for security education.',
-    technologies: ['Python', 'Streamlit'],
-    engineeringAreas: [
-      'Password composition & pattern evaluation',
-      'Interactive security awareness UI',
-      'Entropy & policy checks',
-    ],
-    integrityNote:
-      'Performs local heuristic analysis only; does not query live breach databases or claim AI password prediction.',
-    githubUrl: null,
-  },
-  {
-    id: 'codealpha-secure-code-review',
-    number: '09',
-    name: 'CodeAlpha Secure Code Review',
-    category: 'Application Security / Secure Code Review',
-    filterCategories: ['Application Security', 'Red Team'],
-    relatedModes: ['red-team', 'engineer'],
-    status: 'Completed Internship Project',
-    statusTone: 'completed',
-    shortDescription:
-      'Audited a Python Flask application for security weaknesses, ran Bandit static analysis, investigated findings, and applied code remediations.',
-    fullDescription:
-      'Completed during the CodeAlpha Cyber Security internship, this review systematically inspected a Flask codebase for common web vulnerabilities, paired manual review with Bandit SAST scanning, and documented remediations.',
-    technologies: ['Python', 'Flask', 'Bandit'],
-    engineeringAreas: [
-      'Manual Flask source code auditing',
-      'Bandit static security analysis',
-      'Vulnerability investigation & documentation',
-      'Code-level security remediation',
-    ],
-    githubUrl: null,
-  },
-  {
-    id: 'codealpha-network-sniffer',
-    number: '10',
-    name: 'CodeAlpha Network Sniffer',
-    category: 'Network Security / Packet Analysis',
-    filterCategories: ['Blue Team', 'Red Team'],
-    relatedModes: ['blue-team', 'red-team'],
-    status: 'Completed Internship Project',
-    statusTone: 'completed',
-    shortDescription:
-      'Developed a Python packet-sniffing utility using Scapy to capture network traffic and inspect protocol headers and packet flows.',
-    fullDescription:
-      'Built during the CodeAlpha internship to explore low-level packet capture, protocol dissection, and traffic observation workflows in Python using Scapy.',
-    technologies: ['Python', 'Scapy'],
-    engineeringAreas: [
-      'Live packet capture workflows',
-      'Protocol header inspection',
-      'Network traffic observation',
-    ],
-    githubUrl: null,
-  },
-  {
     id: 'bughunter-ai',
-    number: '11',
+    number: '06',
     name: 'BUGHUNTER AI',
     category: 'AI-Assisted Vulnerability Research / Application Security',
-    filterCategories: ['Red Team', 'Application Security', 'AI & Engineering'],
+    filterCategories: ['Red Team', 'Security Engineering', 'AI & Intelligent Systems'],
     relatedModes: ['red-team', 'engineer'],
     status: 'Early-Stage Development / Specification',
     statusTone: 'early',
+    featuredLayout: 'wide',
+    visualKind: 'concept-mockup',
+    visualVariant: 'bughunter-policy',
     shortDescription:
       'An early-stage AI-assisted vulnerability research concept designed around strict policy authorization, human approval controls, and emergency stop safeguards.',
     fullDescription:
@@ -700,14 +639,90 @@ export const PROJECTS: ProjectItem[] = [
     architectureId: 'bughunter-ai-arch',
   },
   {
+    id: 'ctf-master',
+    number: '07',
+    name: 'CTF Master',
+    category: 'CTF Toolkit / Cybersecurity Learning',
+    filterCategories: ['Red Team', 'Security Engineering'],
+    relatedModes: ['red-team'],
+    status: 'Ongoing Development',
+    statusTone: 'active',
+    featuredLayout: 'standard',
+    visualKind: 'concept-mockup',
+    visualVariant: 'ctf-workspace',
+    shortDescription:
+      'A cybersecurity toolkit and browser extension designed to organize CTF challenges, track notes, and streamline security learning workflows.',
+    fullDescription:
+      'CTF Master is being developed as a practical companion toolkit and browser extension to help organize Capture The Flag challenges, keep structured write-up notes, and support hands-on security study.',
+    technologies: ['Browser Extension', 'JavaScript', 'HTML', 'CSS'],
+    engineeringAreas: [
+      'Challenge organization workflows',
+      'Browser extension UI',
+      'CTF study & note structuring',
+    ],
+    githubUrl: null,
+  },
+  {
+    id: 'codealpha-secure-code-review',
+    number: '08',
+    name: 'CodeAlpha Secure Code Review',
+    category: 'Application Security / Secure Code Review',
+    filterCategories: ['Red Team', 'Security Engineering'],
+    relatedModes: ['red-team', 'engineer'],
+    status: 'Completed Internship Project',
+    statusTone: 'completed',
+    featuredLayout: 'standard',
+    visualKind: 'concept-mockup',
+    visualVariant: 'bandit-ast',
+    shortDescription:
+      'Audited a Python Flask application for security weaknesses, ran Bandit static analysis, investigated findings, and applied code remediations.',
+    fullDescription:
+      'Completed during the CodeAlpha Cyber Security internship, this review systematically inspected a Flask codebase for common web vulnerabilities, paired manual review with Bandit SAST scanning, and documented remediations.',
+    technologies: ['Python', 'Flask', 'Bandit'],
+    engineeringAreas: [
+      'Manual Flask source code auditing',
+      'Bandit static security analysis',
+      'Vulnerability investigation & documentation',
+      'Code-level security remediation',
+    ],
+    githubUrl: null,
+  },
+  {
+    id: 'codealpha-network-sniffer',
+    number: '09',
+    name: 'CodeAlpha Network Sniffer',
+    category: 'Network Security / Packet Analysis',
+    filterCategories: ['Blue Team / DFIR', 'Red Team'],
+    relatedModes: ['blue-team', 'red-team'],
+    status: 'Completed Internship Project',
+    statusTone: 'completed',
+    featuredLayout: 'standard',
+    visualKind: 'concept-mockup',
+    visualVariant: 'scapy-packets',
+    shortDescription:
+      'Developed a Python packet-sniffing utility using Scapy to capture network traffic and inspect protocol headers and packet flows.',
+    fullDescription:
+      'Built during the CodeAlpha internship to explore low-level packet capture, protocol dissection, and traffic observation workflows in Python using Scapy.',
+    technologies: ['Python', 'Scapy'],
+    engineeringAreas: [
+      'Live packet capture workflows',
+      'Protocol header inspection',
+      'Network traffic observation',
+    ],
+    githubUrl: null,
+  },
+  {
     id: 'project-sarathi',
-    number: '12',
+    number: '10',
     name: 'PROJECT SĀRATHI',
     category: 'Personal AI Assistant / AI Systems Engineering',
-    filterCategories: ['AI & Engineering'],
+    filterCategories: ['AI & Intelligent Systems'],
     relatedModes: ['engineer'],
     status: 'Product Planning & Development',
     statusTone: 'early',
+    featuredLayout: 'standard',
+    visualKind: 'concept-mockup',
+    visualVariant: 'sarathi-core',
     shortDescription:
       'A personal AI companion concept exploring cloud AI architecture, workspace assistance, conversational workflows, and a distinct Indian-inspired identity.',
     fullDescription:
@@ -725,13 +740,16 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'briefready',
-    number: '13',
+    number: '11',
     name: 'BriefReady',
     category: 'AI Productivity / Document Intelligence',
-    filterCategories: ['AI & Engineering'],
+    filterCategories: ['AI & Intelligent Systems'],
     relatedModes: ['engineer'],
     status: 'Development / Hackathon Project',
     statusTone: 'early',
+    featuredLayout: 'standard',
+    visualKind: 'concept-mockup',
+    visualVariant: 'briefready-diff',
     metaBadge: 'Team VIBECODER · Technical Lead & AI/Backend Developer',
     shortDescription:
       'An AI-powered document and project brief analysis concept helping teams organize requirements, detect inconsistencies, and draft clearer specifications.',
@@ -745,6 +763,58 @@ export const PROJECTS: ProjectItem[] = [
     ],
     integrityNote:
       'Hackathon and ongoing development concept; experimental intelligence capabilities are still evolving.',
+    githubUrl: null,
+  },
+  {
+    id: 'image-encryption-tool-pro',
+    number: '12',
+    name: 'ImageEncryptionToolPro',
+    category: 'Cryptography / Image Security / Digital Forensics',
+    filterCategories: ['Security Engineering', 'Blue Team / DFIR'],
+    relatedModes: ['engineer', 'blue-team'],
+    status: 'Development',
+    statusTone: 'active',
+    featuredLayout: 'standard',
+    visualKind: 'concept-mockup',
+    visualVariant: 'image-cipher',
+    shortDescription:
+      'A Python-based utility exploring image data obfuscation, encryption concepts, and digital forensics file-handling workflows.',
+    fullDescription:
+      'ImageEncryptionToolPro is a Python project built to explore how image buffers can be transformed, protected, and inspected within digital forensics and basic cryptographic learning exercises.',
+    technologies: ['Python', 'Image Processing'],
+    engineeringAreas: [
+      'Image encryption & transformation exploration',
+      'Digital forensics file-handling workflows',
+      'Reversible pixel/byte operations',
+    ],
+    integrityNote:
+      'Educational & development utility; not intended as independently audited production cryptography.',
+    githubUrl: null,
+  },
+  {
+    id: 'password-analyzer-pro',
+    number: '13',
+    name: 'PasswordAnalyzerPro',
+    category: 'Password Security / Security Analysis',
+    filterCategories: ['Security Engineering', 'Red Team', 'Blue Team / DFIR'],
+    relatedModes: ['red-team', 'blue-team', 'engineer'],
+    status: 'Development',
+    statusTone: 'active',
+    featuredLayout: 'standard',
+    visualKind: 'concept-mockup',
+    visualVariant: 'password-entropy',
+    shortDescription:
+      'A Python and Streamlit application exploring password-strength heuristics, composition checks, and user security awareness.',
+    fullDescription:
+      'PasswordAnalyzerPro evaluates structural password strength, entropy concepts, and common pattern weaknesses inside an interactive Streamlit interface for security education.',
+    technologies: ['Python', 'Streamlit'],
+    engineeringAreas: [
+      'Password composition & pattern evaluation',
+      'Interactive security awareness UI',
+      'Entropy & policy checks',
+    ],
+    integrityNote:
+      'Performs local heuristic analysis only; does not query live breach databases or claim AI password prediction.',
     githubUrl: null,
   },
 ];
@@ -765,6 +835,7 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Used Bandit for static security analysis.',
     ],
     relatedProjectIds: ['codealpha-network-sniffer', 'codealpha-secure-code-review', 'sentinel-ids'],
+    visualCaption: 'Packet capture · Flask SAST · IDS workflow',
   },
   {
     id: 'gurugram-cyber-cell',
@@ -780,6 +851,7 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Collected and assessed cyber-threat data for research and intelligence visualization.',
     ],
     relatedProjectIds: ['cyberintelx'],
+    visualCaption: 'Cybercrime OSINT · Risk telemetry',
   },
   {
     id: 'pinnacle-labs',
@@ -795,6 +867,7 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Participated in vulnerability assessment and network security activities.',
     ],
     relatedProjectIds: ['password-analyzer-pro', 'image-encryption-tool-pro'],
+    visualCaption: 'Threat assessment · Monitoring tasks',
   },
   {
     id: 'prodigy-infotech',
@@ -809,6 +882,7 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Worked with Git and GitHub collaboration workflows.',
     ],
     relatedProjectIds: ['vyom-os'],
+    visualCaption: 'Responsive web · Git collaboration',
   },
 ];
 
@@ -1261,7 +1335,7 @@ export const ROADMAP_TRACKS: RoadmapTrack[] = [
   },
   {
     id: 'engineer',
-    title: 'Cybersecurity Engineer Roadmap',
+    title: 'Security Engineering + AI Roadmap',
     subtitle: 'Engineering progression uniting full-stack systems, secure authentication, and AI security.',
     stages: [
       {
@@ -1321,7 +1395,7 @@ export const ARCHITECTURE_PIPELINES: ArchitecturePipeline[] = [
     id: 'cyberintelx-arch',
     projectId: 'cyberintelx',
     projectName: 'CyberIntelX',
-    subtitle: 'Threat Intelligence Collection & Risk Visualization Flow',
+    subtitle: 'Intelligence Collection → Normalization → Correlation → Investigation → Reporting',
     honestyDisclaimer:
       'Explanatory engineering architecture depicting current and planned investigation workflow modules.',
     stages: [
@@ -1341,28 +1415,21 @@ export const ARCHITECTURE_PIPELINES: ArchitecturePipeline[] = [
       },
       {
         id: 'processing',
-        label: 'Processing',
+        label: 'Normalization',
         role: 'Cleaning & Deduplication',
-        details: 'Parses timestamps, normalizes indicator types, and structures records via Pandas.',
-        controls: ['Pandas', 'Schema Cleanup'],
-      },
-      {
-        id: 'intel-db',
-        label: 'Intelligence Database',
-        role: 'Local Persistence Layer',
-        details: 'Stores structured threat indicators and metadata in SQLite for fast querying.',
-        controls: ['SQLite', 'Parameterized Queries'],
+        details: 'Parses timestamps, normalizes indicator types, and structures records via Pandas into SQLite.',
+        controls: ['Pandas', 'SQLite'],
       },
       {
         id: 'analysis',
-        label: 'Analysis',
+        label: 'Correlation',
         role: 'IOC Correlation Concepts',
-        details: 'Groups overlapping indicators, tags categories, and surfaces recurring patterns.',
+        details: 'Groups overlapping indicators, tags categories, and surfaces recurring risk patterns.',
         controls: ['Tag Grouping', 'Pattern Rules'],
       },
       {
-        id: 'visualization',
-        label: 'Visualization',
+        id: 'investigation',
+        label: 'Investigation',
         role: 'Interactive Cyber-Risk UI',
         details: 'Renders trend charts and severity distributions using Plotly inside Streamlit.',
         controls: ['Streamlit', 'Plotly'],
@@ -1380,49 +1447,42 @@ export const ARCHITECTURE_PIPELINES: ArchitecturePipeline[] = [
     id: 'windows-log-arch',
     projectId: 'windows-log-investigation',
     projectName: 'Windows Log Investigation Platform',
-    subtitle: 'EVTX Forensics & Detection Engine Pipeline',
+    subtitle: 'Event Ingestion → Normalization → Detection → Timeline → Forensic Report',
     honestyDisclaimer:
       'Engineering workflow design focused on offline forensic log analysis and automated rule testing.',
     stages: [
       {
         id: 'evtx-sources',
-        label: 'EVTX Sources',
+        label: 'Event Ingestion',
         role: 'Windows Security & PowerShell Logs',
         details: 'Reads exported Security.evtx and PowerShell Operational event files as forensic artifacts.',
         controls: ['Read-Only Ingestion', 'EVTX Artifacts'],
       },
       {
-        id: 'parsing',
-        label: 'Event Parsing',
-        role: 'Structured Extraction',
-        details: 'Extracts Event IDs, timestamps, process names, user SIDs, and script blocks.',
-        controls: ['Python', 'Field Validation'],
-      },
-      {
         id: 'normalization',
         label: 'Normalization',
         role: 'Unified Event Model',
-        details: 'Maps heterogeneous Windows records into consistent internal event objects.',
-        controls: ['Typed Event Models'],
+        details: 'Extracts Event IDs, timestamps, process names, user SIDs, and normalizes them into typed models.',
+        controls: ['Python', 'Typed Event Models'],
       },
       {
         id: 'detection-engine',
-        label: 'Detection Engine',
+        label: 'Detection',
         role: 'Nested AND/OR & Threshold Rules',
         details: 'Evaluates composable rule trees and event-count thresholds verified with Pytest.',
         controls: ['Nested Logic', 'Pytest Suite'],
       },
       {
         id: 'investigation',
-        label: 'Investigation',
-        role: 'Timeline & Correlation',
+        label: 'Timeline',
+        role: 'Chronological Correlation',
         details: 'Traces sequences of authentication, process creation, and PowerShell execution.',
         controls: ['Chronological Pivoting'],
       },
       {
         id: 'evidence-reports',
-        label: 'Evidence & Reports',
-        role: 'Forensic Findings',
+        label: 'Forensic Report',
+        role: 'Evidence Summary',
         details: 'Documents matched rules and supporting event records clearly for analysts.',
         controls: ['Structured Findings'],
       },
@@ -1432,41 +1492,41 @@ export const ARCHITECTURE_PIPELINES: ArchitecturePipeline[] = [
     id: 'sentinel-ids-arch',
     projectId: 'sentinel-ids',
     projectName: 'Sentinel IDS',
-    subtitle: 'Network Telemetry & Time-Series Detection Architecture',
+    subtitle: 'Packet Capture → Traffic Analysis → Detection → Alert → Response',
     honestyDisclaimer:
       'In-development architectural blueprint exploring network monitoring and event analytics.',
     stages: [
       {
         id: 'traffic',
-        label: 'Network Traffic',
-        role: 'Packet & Flow Telemetry',
+        label: 'Packet Capture',
+        role: 'Network Traffic Telemetry',
         details: 'Observes network packet headers and connection metadata across monitored interfaces.',
         controls: ['Packet Capture'],
       },
       {
         id: 'monitoring',
-        label: 'Monitoring',
+        label: 'Traffic Analysis',
         role: 'Feature Extraction',
         details: 'Extracts IP pairs, ports, flags, and flow timing characteristics in Python.',
         controls: ['Python', 'Flow Summarizer'],
       },
       {
         id: 'detection-pipeline',
-        label: 'Detection Pipeline',
+        label: 'Detection',
         role: 'FastAPI Analysis Service',
         details: 'Evaluates suspicious traffic signatures and anomaly indicators via backend services.',
         controls: ['FastAPI', 'Rule Checks'],
       },
       {
         id: 'event-storage',
-        label: 'Event Storage',
+        label: 'Alert Storage',
         role: 'TimescaleDB Persistence',
         details: 'Stores time-indexed alerts and traffic summaries for historical querying.',
         controls: ['TimescaleDB', 'Time-Series Index'],
       },
       {
         id: 'analysis-ui',
-        label: 'Analysis Interface',
+        label: 'Response Review',
         role: 'React Monitoring Console',
         details: 'Displays network events and inspection details in a responsive React UI.',
         controls: ['React'],
@@ -1477,44 +1537,44 @@ export const ARCHITECTURE_PIPELINES: ArchitecturePipeline[] = [
     id: 'vyom-os-arch',
     projectId: 'vyom-os',
     projectName: 'VYOM-OS',
-    subtitle: 'Passkey Authentication, Encrypted Vault & Consent-Aware AI',
+    subtitle: 'User Interaction → Interface → AI Services → Security Controls → Workspace',
     honestyDisclaimer:
       'Interactive beta architecture emphasizing browser cryptography and server-side AI boundaries.',
     stages: [
       {
+        id: 'interaction',
+        label: 'User Interaction',
+        role: 'Gesture & Command Input',
+        details: 'Captures keyboard commands or optional MediaPipe hand-tracking spatial gestures.',
+        controls: ['MediaPipe', 'Pointer Events'],
+      },
+      {
         id: 'ui',
-        label: 'User Interface',
-        role: 'Spatial Workspace & Hand Tracking',
-        details: 'Next.js & React spatial environment with optional MediaPipe gesture recognition.',
-        controls: ['React / Next.js', 'MediaPipe'],
-      },
-      {
-        id: 'auth',
-        label: 'Authentication',
-        role: 'WebAuthn Passkeys',
-        details: 'Passwordless hardware/platform authenticator verification using WebAuthn.',
-        controls: ['WebAuthn', 'Challenge-Response'],
-      },
-      {
-        id: 'session',
-        label: 'Secure Session',
-        role: 'Short-Lived HttpOnly Cookies',
-        details: 'Protects session state from client-side script access with short expiration windows.',
-        controls: ['HttpOnly', 'Short TTL'],
-      },
-      {
-        id: 'services',
-        label: 'Application Services',
-        role: 'AES-256-GCM Encrypted Vault',
-        details: 'Uses Web Crypto API for authenticated client-side encryption of sensitive workspace items.',
-        controls: ['Web Crypto', 'AES-256-GCM'],
+        label: 'Spatial Interface',
+        role: 'Next.js & React Environment',
+        details: 'Renders translucent modular glass panes for focused spatial workflows.',
+        controls: ['Next.js', 'React'],
       },
       {
         id: 'ai-integration',
-        label: 'AI Integration',
+        label: 'AI Services',
         role: 'Consent-Aware Server Proxy',
-        details: 'Routes AI requests server-side with explicit user consent gates and no client API keys.',
+        details: 'Routes AI requests server-side with explicit user consent gates and zero client keys.',
         controls: ['Server-Side AI', 'Consent Gate'],
+      },
+      {
+        id: 'security-controls',
+        label: 'Security Controls',
+        role: 'WebAuthn & AES-256-GCM',
+        details: 'Enforces passkey login, short-lived HttpOnly sessions, and Web Crypto encrypted vault storage.',
+        controls: ['WebAuthn', 'Web Crypto'],
+      },
+      {
+        id: 'workspace',
+        label: 'Workspace',
+        role: 'Protected User Environment',
+        details: 'Maintains clean session isolation and encrypted user workspace state.',
+        controls: ['HttpOnly Sessions'],
       },
     ],
   },
@@ -1522,7 +1582,7 @@ export const ARCHITECTURE_PIPELINES: ArchitecturePipeline[] = [
     id: 'bughunter-ai-arch',
     projectId: 'bughunter-ai',
     projectName: 'BUGHUNTER AI',
-    subtitle: 'Policy-Enforced Authorized Vulnerability Research Design',
+    subtitle: 'Authorized Scope → Policy Evaluation → Approval → Research Workflow → Human Review',
     honestyDisclaimer:
       'Early-stage specification — explicitly designed so AI cannot expand authorized scope or bypass approval.',
     stages: [
@@ -1555,18 +1615,11 @@ export const ARCHITECTURE_PIPELINES: ArchitecturePipeline[] = [
         controls: ['Multi-Agent Workspace'],
       },
       {
-        id: 'evidence',
-        label: 'Evidence',
-        role: 'Structured Artifact Log',
-        details: 'Captures reproducible steps and observations within an auditable evidence store.',
-        controls: ['Evidence Management'],
-      },
-      {
         id: 'human-review',
-        label: 'Human Review',
+        label: 'Evidence & Review',
         role: 'Final Researcher Verification',
-        details: 'A human security researcher verifies findings and authors responsible disclosures.',
-        controls: ['Operator Sign-Off'],
+        details: 'Captures reproducible evidence and requires human researcher sign-off.',
+        controls: ['Evidence Management'],
       },
     ],
   },
@@ -1586,7 +1639,6 @@ export const RESUME_TRACKS: ResumeTrack[] = [
       'BUGHUNTER AI (Specification)',
     ],
     keyTools: ['Kali Linux', 'Burp Suite', 'Nmap', 'Bandit', 'Scapy', 'Wireshark', 'Python'],
-    // Replace null with '/resumes/mukul-sharma-red-team.pdf' once PDF is uploaded to public/resumes/
     pdfPath: null,
     placeholderNote:
       'PDF binary not yet uploaded to /public/resumes/. This selector is configured and ready for the Red Team PDF file.',

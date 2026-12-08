@@ -142,8 +142,69 @@ export function ContactSection({ activeMode }: ContactSectionProps) {
               building innovative software systems.
             </p>
 
+            {/* Futuristic Communication Routing Visual */}
+            <div className="mt-7 overflow-hidden rounded-2xl border border-slate-800/90 bg-[#0A101D] p-5">
+              <div className="flex items-center justify-between text-xs text-slate-400">
+                <span className="font-mono">Direct Communication Channels</span>
+                <span className="font-mono text-slate-500">Jhansi, IN</span>
+              </div>
+              <svg
+                viewBox="0 0 360 76"
+                className="mt-3 h-16 w-full"
+                role="img"
+                aria-label="Communication channel diagram connecting email, LinkedIn, and GitHub"
+              >
+                <line
+                  x1="48"
+                  y1="38"
+                  x2="180"
+                  y2="38"
+                  stroke={activeMode.accentHex}
+                  strokeOpacity="0.55"
+                  strokeWidth="1.5"
+                />
+                <line
+                  x1="180"
+                  y1="38"
+                  x2="312"
+                  y2="38"
+                  stroke={activeMode.secondaryHex}
+                  strokeOpacity="0.55"
+                  strokeWidth="1.5"
+                />
+                {[
+                  { x: 48, label: 'MAIL' },
+                  { x: 180, label: 'MUKUL' },
+                  { x: 312, label: 'PROFILES' },
+                ].map((node, idx) => (
+                  <g key={node.label}>
+                    <rect
+                      x={node.x - 36}
+                      y="18"
+                      width="72"
+                      height="40"
+                      rx="8"
+                      fill="#060911"
+                      stroke={idx === 1 ? activeMode.accentHex : 'rgba(148,163,184,0.3)'}
+                      strokeWidth={idx === 1 ? '1.5' : '1'}
+                    />
+                    <text
+                      x={node.x}
+                      y="42"
+                      textAnchor="middle"
+                      fill={idx === 1 ? '#F8FAFC' : '#CBD5E1'}
+                      fontSize="10"
+                      fontFamily="JetBrains Mono, monospace"
+                    >
+                      {node.label}
+                    </text>
+                  </g>
+                ))}
+              </svg>
+            </div>
+
             {/* Direct Contact Card */}
-            <div className="mt-7 space-y-4 rounded-2xl border border-slate-800/90 bg-[#0A101D] p-6">
+            <div className="mt-5 space-y-4 rounded-2xl border border-slate-800/90 bg-[#0A101D] p-6">
               <div className="flex items-center justify-between gap-3">
                 <div className="flex items-center gap-3 min-w-0">
                   <Mail className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />

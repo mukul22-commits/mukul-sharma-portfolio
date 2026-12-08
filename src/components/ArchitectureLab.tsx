@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import { ArrowRight, Info } from 'lucide-react';
-import { ARCHITECTURE_PIPELINES } from '../data/portfolio';
+import { ARCHITECTURE_PIPELINES, PROJECTS } from '../data/portfolio';
 import { CareerMode } from '../types/portfolio';
+import { ProjectVisual } from './ProjectVisual';
 
 interface ArchitectureLabProps {
   activeMode: CareerMode;
@@ -29,11 +30,13 @@ export function ArchitectureLab({
     activePipeline.stages.find((s) => s.id === selectedStageId) ??
     activePipeline.stages[0];
 
+  const linkedProject = PROJECTS.find((p) => p.id === activePipeline.projectId);
+
   return (
     <section
       id="architecture-lab"
       aria-labelledby="architecture-lab-heading"
-      className="border-b border-slate-800/70 py-16 sm:py-20"
+      className="border-b border-slate-800/70 py-16 sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
@@ -49,12 +52,11 @@ export function ArchitectureLab({
             </h2>
           </div>
           <p className="max-w-xl text-sm leading-relaxed text-slate-400">
-            Select a project blueprint and click any stage node to inspect data flow,
-            verification controls, and engineering intent.
+            Select a system blueprint and click any stage node to inspect data flow,
+            verification controls, and honest conceptual scope.
           </p>
         </div>
 
-        {/* Project Blueprint Selector */}
         <div
           role="tablist"
           aria-label="Select project architecture"
@@ -84,25 +86,36 @@ export function ArchitectureLab({
           })}
         </div>
 
-        {/* Pipeline Diagram & Stage Inspector */}
         <div className="mt-6 rounded-2xl border border-slate-800/90 bg-[#0A101D] p-6 sm:p-8">
-          <div className="flex flex-col gap-3 border-b border-slate-800/80 pb-5 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <h3 className="font-display text-xl font-semibold text-white">
+          <div className="grid grid-cols-1 items-center gap-6 border-b border-slate-800/80 pb-6 lg:grid-cols-12">
+            <div className="lg:col-span-8">
+              <h3 className="font-display text-2xl font-semibold text-white">
                 {activePipeline.projectName}
               </h3>
-              <p className="mt-1 text-xs text-slate-400 sm:text-sm">
+              <p className="mt-1.5 text-xs text-slate-300 sm:text-sm">
                 {activePipeline.subtitle}
               </p>
+              <div className="mt-3 flex items-start gap-2 text-xs text-slate-400">
+                <Info className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />
+                <span>{activePipeline.honestyDisclaimer}</span>
+              </div>
             </div>
-            <div className="flex items-center gap-2 text-xs text-slate-400">
-              <Info className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />
-              <span>{activePipeline.honestyDisclaimer}</span>
-            </div>
+
+            {linkedProject && (
+              <div className="lg:col-span-4">
+                <ProjectVisual
+                  project={linkedProject}
+                  accentHex={activeMode.accentHex}
+                  aspectClass="aspect-[16/9]"
+                />
+              </div>
+            )}
           </div>
 
           {/* Interactive Flow Nodes */}
-          <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-7">
+          <div
+            className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-6"
+          >
             {activePipeline.stages.map((stage, idx) => {
               const isStageActive = stage.id === activeStage.id;
               return (
@@ -111,7 +124,7 @@ export function ArchitectureLab({
                     type="button"
                     onClick={() => setSelectedStageId(stage.id)}
                     aria-pressed={isStageActive}
-                    className={`flex min-h-[76px] w-full flex-col justify-between rounded-xl border p-3.5 text-left transition-all duration-150 focus-visible:outline-2 focus-visible:outline-cyan-400 ${
+                    className={`flex min-h-[82px] w-full flex-col justify-between rounded-xl border p-3.5 text-left transition-all duration-150 focus-visible:outline-2 focus-visible:outline-cyan-400 ${
                       isStageActive
                         ? 'bg-[#101A2F] text-white'
                         : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:border-slate-700 hover:text-white'
